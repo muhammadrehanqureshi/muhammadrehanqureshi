@@ -47,10 +47,21 @@ open_to:
 
 I build my own trading tools for the Pakistan Stock Exchange. The main one is **[Quant of Rehan](https://github.com/muhammadrehanqureshi/quant-of-rehan)**, a Windows order-flow desk written in Go.
 
-- Splits each scrip's volume into buying, selling and unclear shares, using the bid and ask on every print.
-- Covers only the 297 companies of the KMIALLSHR sharia-compliant index. No other scrip enters the build.
-- Scans the 1, 3, 5 and 15 minute bars with a Kalman trend filter and an EMA 9/21 cross, and signals when all four agree. Long only, +1.6% take profit, -0.8% stop loss, signals only. It never places an order.
-- Runs on a Go desktop app, a Cloudflare Worker relay with a Durable Object, and a Python recorder on GitHub Actions.
+```yaml
+psx_achievements:
+  - 🏆 Built Quant of Rehan, my own order-flow desk for the Pakistan Stock Exchange, in Go.
+  - 📊 Split every scrip's volume into buying, selling and unclear shares, from the bid and ask on each print.
+  - 🎯 Covered only the 297 companies of the KMIALLSHR sharia-compliant index. No other scrip enters the build.
+
+signals_and_rules:
+  - ⚡ Scanned the 1, 3, 5 and 15 minute bars with a Kalman trend filter and an EMA 9/21 cross, and signalled when all four agreed.
+  - 🛡️ Kept it long only and signal only: +1.6% take profit, -0.8% stop loss. It never places an order.
+  - 🔔 Made the desk ring my desktop for 100k share prints, the market open and close, and TODAY'S CANDIDATE.
+
+runs_on:
+  - 🛰️ A Go desktop app, a Cloudflare Worker relay with a Durable Object, and a Python recorder on GitHub Actions.
+  - 🗂️ A five year bar archive for the KMIALL universe, back to 15 November 2021.
+```
 
 ![Go](https://img.shields.io/badge/Go-%2300ADD8.svg?style=for-the-badge&logo=go&logoColor=white) ![Cloudflare](https://img.shields.io/badge/Cloudflare-%23F38020.svg?style=for-the-badge&logo=cloudflare&logoColor=white)
 
