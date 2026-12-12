@@ -32,18 +32,6 @@ currently_learning:
   - 🛡️ AI security (Adversarial ML)
   - ⚡ High-performance model serving
 
-passionate_about:
-  - 📚 Creating open-source learning resources
-  - 🤝 Collaborating on security projects
-
-open_to:
-  - 🌐 Remote roles in information security/cyber security
-  - 🛠️ Open source collaborations
-```
-
----
-
-```yaml
 psx_achievements:
   - 🏆 Built Quant of Rehan in Go
   - 📊 Buying, selling and unclear shares
@@ -51,6 +39,14 @@ psx_achievements:
   - 🛰️ Go app, Cloudflare relay, Python recorder
   - 🗂️ Bar archive back to 2021
   - 🔔 Pop-ups for 100k and market events
+
+passionate_about:
+  - 📚 Creating open-source learning resources
+  - 🤝 Collaborating on security projects
+
+open_to:
+  - 🌐 Remote roles in information security/cyber security
+  - 🛠️ Open source collaborations
 ```
 
 ---
