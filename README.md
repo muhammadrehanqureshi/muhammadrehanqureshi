@@ -48,15 +48,9 @@ psx_achievements:
   - 🏆 Built Quant of Rehan in Go
   - 📊 Buying, selling and unclear shares
   - 🎯 297 KMIALLSHR companies only
-
-runs_on:
   - 🛰️ Go app, Cloudflare relay, Python recorder
   - 🗂️ Bar archive back to 2021
-
-signals_and_rules:
-  - 🔔 Pop-up at 100k shares
-  - 🔔 Pop-up at market open and close
-  - 🔔 Today's candidate pop-up
+  - 🔔 Pop-ups for 100k and market events
 ```
 
 ---
@@ -71,15 +65,15 @@ signals_and_rules:
 
 **SIEM & Monitoring:**
 
-![Splunk](https://img.shields.io/badge/splunk-%23FA572A.svg?style=for-the-badge&logo=splunk&logoColor=white) ![Microsoft Sentinel](https://img.shields.io/badge/microsoft%20sentinel-%232F89ED.svg?style=for-the-badge&logo=gnu-microsoft&logoColor=white) ![QRadar](https://img.shields.io/badge/QRadar-%232C3E50.svg?style=for-the-badge&logo=qradar&logoColor=white) ![ArcSight](https://img.shields.io/badge/ArcSight-%23F52020.svg?style=for-the-badge&logo=arcsight&logoColor=white) ![Wireguard](https://img.shields.io/badge/wireguard-%23961515.svg?style=for-the-badge&logo=wireguard&logoColor=white) ![TOR](https://img.shields.io/badge/tor-%23902391.svg?style=for-the-badge&logo=tor-project&logoColor=white) 
+![ArcSight](https://img.shields.io/badge/ArcSight-%23F52020.svg?style=for-the-badge&logo=arcsight&logoColor=white) ![Microsoft Sentinel](https://img.shields.io/badge/microsoft%20sentinel-%232F89ED.svg?style=for-the-badge&logo=gnu-microsoft&logoColor=white) ![QRadar](https://img.shields.io/badge/QRadar-%232C3E50.svg?style=for-the-badge&logo=qradar&logoColor=white) ![Splunk](https://img.shields.io/badge/splunk-%23FA572A.svg?style=for-the-badge&logo=splunk&logoColor=white) ![TOR](https://img.shields.io/badge/tor-%23902391.svg?style=for-the-badge&logo=tor-project&logoColor=white) ![Wireguard](https://img.shields.io/badge/wireguard-%23961515.svg?style=for-the-badge&logo=wireguard&logoColor=white) 
 
 **Vulnerability Management:**
 
-![Nessus](https://img.shields.io/badge/Nessus-%2352C0C7.svg?style=for-the-badge&logo=nessus&logoColor=white) ![Burp Suite](https://img.shields.io/badge/Burp%20Suite-%23F76511.svg?style=for-the-badge&logo=burp-suite&logoColor=white) ![Nmap](https://img.shields.io/badge/Nmap-%2345D5F7.svg?style=for-the-badge&logo=nmap&logoColor=white) ![Metasploit](https://img.shields.io/badge/Metasploit-%23F01313.svg?style=for-the-badge&logo=metasploit&logoColor=white) 
+![Burp Suite](https://img.shields.io/badge/Burp%20Suite-%23F76511.svg?style=for-the-badge&logo=burp-suite&logoColor=white) ![Metasploit](https://img.shields.io/badge/Metasploit-%23F01313.svg?style=for-the-badge&logo=metasploit&logoColor=white) ![Nessus](https://img.shields.io/badge/Nessus-%2352C0C7.svg?style=for-the-badge&logo=nessus&logoColor=white) ![Nmap](https://img.shields.io/badge/Nmap-%2345D5F7.svg?style=for-the-badge&logo=nmap&logoColor=white) 
 
 **Cloud Security:**
 
-![AWS](https://img.shields.io/badge/AWS-%23FF8312.svg?style=for-the-badge&logo=amazon&logoColor=white) ![Azure](https://img.shields.io/badge/Azure-%23029AF2.svg?style=for-the-badge&logo=azure&logoColor=white) ![Google Cloud](https://img.shields.io/badge/Google%20Cloud-%23FFD003.svg?style=for-the-badge&logo=google&logoColor=white) ![Cloudflare](https://img.shields.io/badge/Cloudflare-%23F38020.svg?style=for-the-badge&logo=cloudflare&logoColor=white)
+![AWS](https://img.shields.io/badge/AWS-%23FF8312.svg?style=for-the-badge&logo=amazon&logoColor=white) ![Azure](https://img.shields.io/badge/Azure-%23029AF2.svg?style=for-the-badge&logo=azure&logoColor=white) ![Cloudflare](https://img.shields.io/badge/Cloudflare-%23F38020.svg?style=for-the-badge&logo=cloudflare&logoColor=white) ![Google Cloud](https://img.shields.io/badge/Google%20Cloud-%23FFD003.svg?style=for-the-badge&logo=google&logoColor=white)
 
 **Endpoint Protection:**
 
@@ -87,15 +81,15 @@ signals_and_rules:
 
 **Networking:**
 
-![Firewalls](https://img.shields.io/badge/Firewalls-%23EB861A.svg?style=for-the-badge&logo=firewall&logoColor=white) ![VPNS](https://img.shields.io/badge/VPNs-%231A90EB.svg?style=for-the-badge&logo=vpn&logoColor=white) ![IDS/IPS](https://img.shields.io/badge/IDS/IPS-%234DED18.svg?style=for-the-badge&logo=ids/ips&logoColor=white) ![Wireshark](https://img.shields.io/badge/Wireshark-%231059EB.svg?style=for-the-badge&logo=wireshark&logoColor=white)
+![Firewalls](https://img.shields.io/badge/Firewalls-%23EB861A.svg?style=for-the-badge&logo=firewall&logoColor=white) ![IDS/IPS](https://img.shields.io/badge/IDS/IPS-%234DED18.svg?style=for-the-badge&logo=ids/ips&logoColor=white) ![VPNS](https://img.shields.io/badge/VPNs-%231A90EB.svg?style=for-the-badge&logo=vpn&logoColor=white) ![Wireshark](https://img.shields.io/badge/Wireshark-%231059EB.svg?style=for-the-badge&logo=wireshark&logoColor=white)
 
 **Compliance:**
 
-![ISO 27001](https://img.shields.io/badge/ISO%2027001-%232B64D9.svg?style=for-the-badge&logo=iso-27001&logoColor=white) ![NIST](https://img.shields.io/badge/NIST-%231A62BD.svg?style=for-the-badge&logo=nist&logoColor=white) ![GDPR](https://img.shields.io/badge/GDPR-%230C2A5E.svg?style=for-the-badge&logo=gdpr&logoColor=white) ![HIPAA](https://img.shields.io/badge/HIPAA-%231856B8.svg?style=for-the-badge&logo=hipaa&logoColor=white)
+![GDPR](https://img.shields.io/badge/GDPR-%230C2A5E.svg?style=for-the-badge&logo=gdpr&logoColor=white) ![HIPAA](https://img.shields.io/badge/HIPAA-%231856B8.svg?style=for-the-badge&logo=hipaa&logoColor=white) ![ISO 27001](https://img.shields.io/badge/ISO%2027001-%232B64D9.svg?style=for-the-badge&logo=iso-27001&logoColor=white) ![NIST](https://img.shields.io/badge/NIST-%231A62BD.svg?style=for-the-badge&logo=nist&logoColor=white)
 
 **Scripting:**
 
-![Python](https://img.shields.io/badge/Python-%23F2E70F.svg?style=for-the-badge&logo=python&logoColor=white) ![Bash](https://img.shields.io/badge/Bash-%23383833.svg?style=for-the-badge&logo=gnu-bash&logoColor=white) ![Java](https://img.shields.io/badge/java-%23F21B1B.svg?style=for-the-badge&logo=java&logoColor=white) ![Go](https://img.shields.io/badge/Go-%2300ADD8.svg?style=for-the-badge&logo=go&logoColor=white)
+![Bash](https://img.shields.io/badge/Bash-%23383833.svg?style=for-the-badge&logo=gnu-bash&logoColor=white) ![Go](https://img.shields.io/badge/Go-%2300ADD8.svg?style=for-the-badge&logo=go&logoColor=white) ![Java](https://img.shields.io/badge/java-%23F21B1B.svg?style=for-the-badge&logo=java&logoColor=white) ![Python](https://img.shields.io/badge/Python-%23F2E70F.svg?style=for-the-badge&logo=python&logoColor=white)
 
 **Cryptography:**
 
